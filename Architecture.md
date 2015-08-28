@@ -1,0 +1,1 @@
+![](http://image.slidesharecdn.com/dockerconeualexmesosphere-141210192612-conversion-gate01/95/building-web-scale-apps-with-docker-and-mesos-by-alex-rukletsov-mesosphere-30-638.jpg?cb=1418239699)
